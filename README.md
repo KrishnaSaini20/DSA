@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/KrishnaSaini20/DSA/tree/master/0041-first-missing-positive) |
 | [0242-valid-anagram](https://github.com/KrishnaSaini20/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 ## Sorting
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/KrishnaSaini20/DSA/tree/master/0041-first-missing-positive) |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 ## Math
 |  |
