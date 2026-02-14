@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0147-insertion-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0147-insertion-sort-list) |
 | [0242-valid-anagram](https://github.com/KrishnaSaini20/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 ## Array
@@ -36,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KrishnaSaini20/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Linked List
+|  |
+| ------- |
+| [0147-insertion-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0147-insertion-sort-list) |
 <!---LeetCode Topics End-->
