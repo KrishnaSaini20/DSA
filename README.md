@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/KrishnaSaini20/DSA/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/KrishnaSaini20/DSA/tree/master/0042-trapping-rain-water) |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -46,4 +47,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/KrishnaSaini20/DSA/tree/master/0021-merge-two-sorted-lists) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/KrishnaSaini20/DSA/tree/master/0042-trapping-rain-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/KrishnaSaini20/DSA/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/KrishnaSaini20/DSA/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/KrishnaSaini20/DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
