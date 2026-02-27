@@ -93,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KrishnaSaini20/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0078-subsets](https://github.com/KrishnaSaini20/DSA/tree/master/0078-subsets) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/KrishnaSaini20/DSA/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
