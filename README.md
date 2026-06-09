@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/KrishnaSaini20/DSA/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KrishnaSaini20/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/KrishnaSaini20/DSA/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/KrishnaSaini20/DSA/tree/master/0141-linked-list-cycle) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/KrishnaSaini20/DSA/tree/master/0001-two-sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/KrishnaSaini20/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/KrishnaSaini20/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/KrishnaSaini20/DSA/tree/master/0042-trapping-rain-water) |
