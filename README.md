@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0147-insertion-sort-list) |
 | [0242-valid-anagram](https://github.com/KrishnaSaini20/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/KrishnaSaini20/DSA/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Array
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/KrishnaSaini20/DSA/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/KrishnaSaini20/DSA/tree/master/0287-find-the-duplicate-number) |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/KrishnaSaini20/DSA/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Math
 |  |
 | ------- |
@@ -105,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/KrishnaSaini20/DSA/tree/master/0176-second-highest-salary) |
+## Greedy
+|  |
+| ------- |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/KrishnaSaini20/DSA/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 <!---LeetCode Topics End-->
