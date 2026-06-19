@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KrishnaSaini20/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0032-longest-valid-parentheses](https://github.com/KrishnaSaini20/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/KrishnaSaini20/DSA/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/KrishnaSaini20/DSA/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/KrishnaSaini20/DSA/tree/master/0344-reverse-string) |
@@ -89,10 +90,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/KrishnaSaini20/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/KrishnaSaini20/DSA/tree/master/0042-trapping-rain-water) |
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/KrishnaSaini20/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/KrishnaSaini20/DSA/tree/master/0042-trapping-rain-water) |
 ## Monotonic Stack
 |  |
