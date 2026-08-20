@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/KrishnaSaini20/DSA/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/KrishnaSaini20/DSA/tree/master/0344-reverse-string) |
 | [1542-consecutive-characters](https://github.com/KrishnaSaini20/DSA/tree/master/1542-consecutive-characters) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/KrishnaSaini20/DSA/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/KrishnaSaini20/DSA/tree/master/0290-word-pattern) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KrishnaSaini20/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/KrishnaSaini20/DSA/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Sorting
 |  |
 | ------- |
