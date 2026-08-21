@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KrishnaSaini20/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0032-longest-valid-parentheses](https://github.com/KrishnaSaini20/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/KrishnaSaini20/DSA/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/KrishnaSaini20/DSA/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/KrishnaSaini20/DSA/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/KrishnaSaini20/DSA/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/KrishnaSaini20/DSA/tree/master/0344-reverse-string) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KrishnaSaini20/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/KrishnaSaini20/DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/KrishnaSaini20/DSA/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/KrishnaSaini20/DSA/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/KrishnaSaini20/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/KrishnaSaini20/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/KrishnaSaini20/DSA/tree/master/0142-linked-list-cycle-ii) |
@@ -177,4 +179,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/KrishnaSaini20/DSA/tree/master/0918-maximum-sum-circular-subarray) |
+## Sliding Window
+|  |
+| ------- |
+| [0076-minimum-window-substring](https://github.com/KrishnaSaini20/DSA/tree/master/0076-minimum-window-substring) |
 <!---LeetCode Topics End-->
