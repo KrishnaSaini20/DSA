@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/KrishnaSaini20/DSA/tree/master/0049-group-anagrams) |
 | [0147-insertion-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/KrishnaSaini20/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/KrishnaSaini20/DSA/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/KrishnaSaini20/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/KrishnaSaini20/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0147-insertion-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/KrishnaSaini20/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/KrishnaSaini20/DSA/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/KrishnaSaini20/DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/KrishnaSaini20/DSA/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/KrishnaSaini20/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/KrishnaSaini20/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0148-sort-list) |
 | [0287-find-the-duplicate-number](https://github.com/KrishnaSaini20/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/KrishnaSaini20/DSA/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/KrishnaSaini20/DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -172,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0148-sort-list) |
 | [0918-maximum-sum-circular-subarray](https://github.com/KrishnaSaini20/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
 |  |
@@ -185,4 +189,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/KrishnaSaini20/DSA/tree/master/0076-minimum-window-substring) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/KrishnaSaini20/DSA/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
