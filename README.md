@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/KrishnaSaini20/DSA/tree/master/0102-binary-tree-level-order-traversal) |
+| [0110-balanced-binary-tree](https://github.com/KrishnaSaini20/DSA/tree/master/0110-balanced-binary-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/KrishnaSaini20/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0572-subtree-of-another-tree](https://github.com/KrishnaSaini20/DSA/tree/master/0572-subtree-of-another-tree) |
 ## Breadth-First Search
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/KrishnaSaini20/DSA/tree/master/0102-binary-tree-level-order-traversal) |
+| [0110-balanced-binary-tree](https://github.com/KrishnaSaini20/DSA/tree/master/0110-balanced-binary-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/KrishnaSaini20/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0572-subtree-of-another-tree](https://github.com/KrishnaSaini20/DSA/tree/master/0572-subtree-of-another-tree) |
 ## Prefix Sum
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0110-balanced-binary-tree](https://github.com/KrishnaSaini20/DSA/tree/master/0110-balanced-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/KrishnaSaini20/DSA/tree/master/0572-subtree-of-another-tree) |
 ## String Matching
 |  |
