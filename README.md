@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/KrishnaSaini20/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1095-find-in-mountain-array](https://github.com/KrishnaSaini20/DSA/tree/master/1095-find-in-mountain-array) |
 | [1732-find-the-highest-altitude](https://github.com/KrishnaSaini20/DSA/tree/master/1732-find-the-highest-altitude) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/KrishnaSaini20/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/KrishnaSaini20/DSA/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Math
 |  |
