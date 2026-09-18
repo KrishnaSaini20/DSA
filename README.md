@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/KrishnaSaini20/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/KrishnaSaini20/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0128-longest-consecutive-sequence](https://github.com/KrishnaSaini20/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/KrishnaSaini20/DSA/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/KrishnaSaini20/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/KrishnaSaini20/DSA/tree/master/0287-find-the-duplicate-number) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/KrishnaSaini20/DSA/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/KrishnaSaini20/DSA/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/KrishnaSaini20/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/KrishnaSaini20/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/KrishnaSaini20/DSA/tree/master/0287-find-the-duplicate-number) |
